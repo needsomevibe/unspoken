@@ -11,7 +11,17 @@ import SwiftUI
 struct unspokenApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
         }
     }
 }
+
+private struct RootView: View {
+    @AppStorage("settings.theme") private var theme: ThemeOption = .system
+
+    var body: some View {
+        HonestPollView()
+            .preferredColorScheme(theme.colorScheme)
+    }
+}
+

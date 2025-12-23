@@ -1,0 +1,111 @@
+{
+  "emotionsFeelings": {
+    "displayName": "Emotions & Feelings",
+    "questions": [
+      "I sometimes hide how I really feel to avoid conflict.",
+      "I find it hard to say “I’m hurt” when I am.",
+      "I need reassurance more often than people realize.",
+      "I feel loved when I’m listened to without interruptions.",
+      "I struggle to sit with painful feelings without fixing them.",
+      "I want my partner to notice small emotional shifts in me.",
+      "I’m afraid that my needs might be “too much.”",
+      "I often confuse being calm with being disconnected.",
+      "I want to be asked follow‑up questions when I open up.",
+      "I’m learning to name my emotions instead of acting them out.",
+      "I feel safe when my feelings are not rushed or minimized.",
+      "I sometimes test love by withdrawing to see who follows."
+    ]
+  },
+  "jealousyBoundaries": {
+    "displayName": "Jealousy & Boundaries",
+    "questions": [
+      "Jealousy shows me something I need to talk about, not hide.",
+      "I want clearer boundaries around private vs. shared spaces.",
+      "I’m okay with my partner having close friends of any gender.",
+      "I need to know how we’ll handle exes or past relationships.",
+      "I feel uneasy when plans change last minute without context.",
+      "I want us to define what “flirting” means in our relationship.",
+      "I’m triggered by secrecy more than by openness.",
+      "I prefer transparency over surprise when it comes to DMs.",
+      "I’m willing to revisit boundaries as our needs evolve.",
+      "I sometimes mistake anxiety for intuition in jealousy."
+    ]
+  },
+  "futureCommitment": {
+    "displayName": "Future & Commitment",
+    "questions": [
+      "I want to understand what long‑term commitment means to you.",
+      "I see commitment as daily choices, not just milestones.",
+      "I want alignment on money, home, and lifestyle goals.",
+      "I need clarity on timelines: moving in, marriage, kids (or not).",
+      "I want us to plan for growth, not just stability.",
+      "I feel closer when we make future decisions together.",
+      "I’m scared to promise things I don’t fully control.",
+      "I want to talk about deal‑breakers without fear.",
+      "I believe commitment includes space for individuality.",
+      "I’m open to changing plans if we learn something new."
+    ]
+  },
+  "intimacyDesire": {
+    "displayName": "Intimacy & Desire",
+    "questions": [
+      "I want to talk openly about what turns us on and off.",
+      "I feel desired when there’s anticipation, not just spontaneity.",
+      "I want consent to be joyful, explicit, and ongoing.",
+      "I’m curious about exploring fantasies safely and slowly.",
+      "I need emotional closeness for physical intimacy to feel deep.",
+      "I like aftercare: checking in, cuddling, decompressing.",
+      "I want to feel wanted for who I am, not just my body.",
+      "I’m open to scheduled intimacy if life gets busy.",
+      "I feel safe when “no” is welcomed without pressure.",
+      "I’m learning the difference between desire and obligation.",
+      "I want us to have a shared language for pleasure.",
+      "I like talking about intimacy outside of intimate moments."
+    ]
+  },
+  "funDailyLife": {
+    "displayName": "Fun & Daily Life",
+    "questions": [
+      "I want small rituals that make ordinary days feel special.",
+      "I feel connected when we laugh at the same silly things.",
+      "I like planning micro‑adventures, not just big trips.",
+      "I want our home to feel like a team project, not chores.",
+      "I enjoy surprises, but I also need predictability.",
+      "I want alone time without anyone taking it personally.",
+      "I love celebrating tiny wins together.",
+      "I want us to try new hobbies just to play, not to be good.",
+      "I feel loved when we check in during the day.",
+      "I want tech‑free time where we’re fully present."
+    ]
+  },
+  "secretsConfessions": {
+    "displayName": "Secrets & Confessions",
+    "questions": [
+      "There are things I haven’t shared because I fear judgment.",
+      "I want a safe space to talk about past mistakes.",
+      "I’m afraid that total honesty might change how you see me.",
+      "I want to know your “hard to say” truths at your pace.",
+      "I believe secrets grow heavier in silence.",
+      "I want to be told when something is hard to hear — gently.",
+      "I can handle the truth better than the unknown.",
+      "I want a ritual for difficult conversations.",
+      "I’m learning to be honest without dramatizing.",
+      "I want to feel that confession leads to repair, not punishment."
+    ]
+  },
+  "personalGrowthChange": {
+    "displayName": "Personal Growth & Change",
+    "questions": [
+      "I want us to support each other’s evolution, not just comfort.",
+      "I want feedback that’s kind, direct, and actionable.",
+      "I believe growth requires discomfort — in small doses.",
+      "I’m okay to outgrow old habits that kept me safe before.",
+      "I want to track our progress and celebrate change.",
+      "I need patience when I try new ways of relating.",
+      "I want to repair well after conflict, not avoid it.",
+      "I’m willing to unlearn patterns that block closeness.",
+      "I want a partner who’s curious, not defensive.",
+      "I believe love deepens when we both keep growing."
+    ]
+  }
+}
